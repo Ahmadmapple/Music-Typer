@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV - Achmad Caesar Ramadhan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#section1" class="logo" aria-label="Logo Caesar">
+          <!-- Simple SVG logo -->
+          <svg width="36" height="36" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <title>Caesar</title>
+            <circle cx="24" cy="24" r="22" fill="white"/>
+            <path d="M31 16c-2.9-2.2-7.1-2.1-10 .1-3.3 2.4-4.6 6.9-3 10.7 1.7 4.1 6.3 6.3 10.6 5" stroke="#16167E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="#section1">Game</a>
+          <a href="#section2">Perkenalan</a>
+          <a href="#section4">Belajar</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECTION 1: Game + Info Panel -->
+      <section id="section1" class="section">
+        <div class="container split">
+          <div class="col">
+            <h2 class="section-title">Game Cocok Kartu</h2>
+            <p class="section-subtitle">Coba cocokkan 12 kartu (4×3): Stambuk, Nama, NIM, Motto Hidup, Hobi, dan KOM.</p>
+            <div id="memory-grid" class="memory-grid" aria-label="Papan game cocok kartu" role="grid"></div>
+          </div>
+          <div class="col">
+            <div class="info-panel" aria-live="polite">
+              <div id="mystery" class="mystery" aria-hidden="false">?</div>
+              <div id="details" class="details" aria-hidden="true">
+                <h3>Hasil Pencocokan</h3>
+                <dl class="details-list">
+                  <div class="row"><dt>Nama</dt><dd>Achmad Caesar Ramadhan</dd></div>
+                  <div class="row"><dt>NIM</dt><dd>241401011</dd></div>
+                  <div class="row"><dt>KOM</dt><dd>B</dd></div>
+                  <div class="row"><dt>Stambuk</dt><dd>2024</dd></div>
+                  <div class="row"><dt>Hobi</dt>
+                    <dd>
+                      <ul class="hobbies">
+                        <li>Catur</li>
+                        <li>Scroll sosmed</li>
+                        <li>Bermain game</li>
+                      </ul>
+                    </dd>
+                  </div>
+                  <div class="row"><dt>Motto hidup</dt>
+                    <dd><em>Ilmu dan Adab adalah satu kesatuan, karena Ilmu tanpa adab seperti api tanpa kayu bakar, dan adab tanpa ilmu seperti jasad tanpa ruh.</em></dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: Perkenalan -->
+      <section id="section2" class="section">
+        <div class="container intro">
+          <div class="intro-media">
+            <img src="https://via.placeholder.com/900x520.png?text=Foto+Profil" alt="Foto profil Achmad Caesar Ramadhan" />
+          </div>
+          <div class="intro-text">
+            <h2 class="section-title">Perkenalan Singkat</h2>
+            <p>
+              Hai! Saya <strong>Achmad Caesar Ramadhan</strong>. Saya antusias di dunia pengembangan web dan
+              senang memecahkan masalah lewat kode. Fokus saya pada pengalaman pengguna, struktur
+              semantik yang rapi, dan performa aplikasi yang efisien. Di waktu luang, saya menikmati
+              catur, scrolling sosmed, dan bermain game.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Tabel 8x4 -->
+      <section id="section3" class="section">
+        <div class="container">
+          <h2 class="section-title">Tabel 8×4</h2>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Kol 1</th>
+                  <th>Kol 2</th>
+                  <th>Kol 3</th>
+                  <th>Kol 4</th>
+                  <th>Kol 5</th>
+                  <th>Kol 6</th>
+                  <th>Kol 7</th>
+                  <th>Kol 8</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Baris 1</th>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                </tr>
+                <tr>
+                  <th scope="row">Baris 2</th>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                </tr>
+                <tr>
+                  <th scope="row">Baris 3</th>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                </tr>
+                <tr>
+                  <th scope="row">Baris 4</th>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                  <td>Data</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Mengenal HTML, CSS, JS, Tailwind -->
+      <section id="section4" class="section">
+        <div class="container">
+          <h2 class="section-title">Mengenal HTML, CSS, JS, dan Tailwind</h2>
+          <p>
+            HTML menyusun struktur konten, CSS mengatur tampilan, JavaScript menambahkan interaktivitas,
+            dan Tailwind adalah utility-first CSS framework untuk styling yang cepat dan konsisten. Berikut beberapa materi video yang dapat membantu Anda memulai:
+          </p>
+          <div class="videos-grid">
+            <div class="video">
+              <div class="video-title">HTML Dasar</div>
+              <iframe src="https://www.youtube.com/embed/pQN-pnXPaVg" title="HTML Full Course" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video">
+              <div class="video-title">CSS Dasar</div>
+              <iframe src="https://www.youtube.com/embed/1Rs2ND1ryYc" title="CSS Full Course" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video">
+              <div class="video-title">JavaScript Dasar</div>
+              <iframe src="https://www.youtube.com/embed/jS4aFq5-91M" title="JavaScript Full Course" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video">
+              <div class="video-title">Tailwind CSS</div>
+              <iframe src="https://www.youtube.com/embed/dFgzHOX84xQ" title="Tailwind CSS Crash Course" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: Cara Membuat Website Sederhana -->
+      <section id="section5" class="section">
+        <div class="container">
+          <h2 class="section-title">Cara Membuat Website Sederhana</h2>
+          <div class="steps">
+            <div class="step">
+              <h3>Langkah 1: Siapkan Folder Proyek</h3>
+              <p>Buat folder berisi tiga file: <code>index.html</code>, <code>styles.css</code>, dan <code>script.js</code>.</p>
+              <img class="step-image" src="https://via.placeholder.com/960x480.png?text=Struktur+Folder" alt="Contoh struktur folder proyek" />
+            </div>
+            <div class="step">
+              <h3>Langkah 2: Tulis Struktur HTML</h3>
+              <p>Gunakan elemen semantik seperti <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, dan <code>&lt;footer&gt;</code>.</p>
+              <img class="step-image" src="https://via.placeholder.com/960x480.png?text=HTML+Semantik" alt="Contoh struktur HTML semantik" />
+            </div>
+            <div class="step">
+              <h3>Langkah 3: Tambahkan Styling</h3>
+              <p>Tulis CSS untuk layout responsif, tipografi, dan warna brand.</p>
+              <img class="step-image" src="https://via.placeholder.com/960x480.png?text=Styling+CSS" alt="Contoh styling CSS" />
+            </div>
+            <div class="step">
+              <h3>Langkah 4: Tambahkan Interaktivitas</h3>
+              <p>Implementasikan JavaScript untuk aksi klik, animasi, atau mengambil data.</p>
+              <img class="step-image" src="https://via.placeholder.com/960x480.png?text=Interaktivitas+JS" alt="Contoh interaktivitas JavaScript" />
+            </div>
+            <div class="step">
+              <h3>Langkah 5: Uji di Berbagai Perangkat</h3>
+              <p>Cek tampilan di desktop dan perangkat mobile. Perbaiki jika ada yang kurang rapi.</p>
+              <img class="step-image" src="https://via.placeholder.com/960x480.png?text=Uji+Responsif" alt="Contoh uji responsif" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: Kesan dan Pesan -->
+      <section id="section6" class="section">
+        <div class="container">
+          <h2 class="section-title">Kesan dan Pesan Belajar Web</h2>
+          <div class="impressions">
+            <p class="lead">Belajar web itu seperti menyusun puzzle: potongan demi potongan menjadi pengalaman yang bermakna.</p>
+            <blockquote>
+              <span class="spark">Bangun konsisten</span>, <span class="spark">eksperimen berani</span>, dan <span class="spark">rayakan progres kecil</span> — esok akan terasa lebih mudah.
+            </blockquote>
+            <div class="pillars">
+              <div class="pillar">Struktur</div>
+              <div class="pillar">Tampilan</div>
+              <div class="pillar">Interaksi</div>
+              <div class="pillar">Aksesibilitas</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="identity">
+          <strong>caesar</strong>
+        </div>
+        <ul class="contact">
+          <li>Email: <a href="mailto:orptichd@gmail.com">orptichd@gmail.com</a></li>
+          <li>IG: <a href="https://instagram.com/Ahmadmapple" target="_blank" rel="noopener noreferrer">Ahmadmapple</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
